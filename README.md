@@ -22,5 +22,5 @@ Explore my selected graphic design projects in the folders above.
 
 ## Contact
 
-For design inquiries and collaboration, feel free to connect with me on Fiverr( https://www.fiverr.com/iffatrahmanetu/buying?source=avatar_menu_profile ) or
+For design inquiries and collaboration, feel free to connect with me on Fiverr( [https://www.fiverr.com/iffatrahmanetu/buying?source=avatar_menu_profile](https://www.fiverr.com/s/P4mVqqg) ) or
 Email: iffatrahmanetu@gmail.com .
